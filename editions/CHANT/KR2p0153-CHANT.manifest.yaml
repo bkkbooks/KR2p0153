@@ -1,0 +1,141 @@
+canonical_identifier: bkk:krp/KR2p0153/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR2p0153/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 唐虞之道
+  identifiers:
+    krp: KR2p0153
+  tags:
+    kr-categories: KR2p
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0153.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR2p0153_001-CHANT.yaml, hash: 'sha256:a7fea76f679ff20d1ffddf54c820c21207f1067229b8ae0cd9eaac12d79bb8c8'}
+  - {seq: 2, filename: KR2p0153_002-CHANT.yaml, hash: 'sha256:23dd6a6b455533ab4f83309e21c1f26c830b26daecd811995f9876b327c43168'}
+  - {seq: 3, filename: KR2p0153_003-CHANT.yaml, hash: 'sha256:070e00f4f2c5ccbc5a13e5051efaf92ce6e4d03fee89a72fbcdc2ad64891d65a'}
+  - {seq: 4, filename: KR2p0153_004-CHANT.yaml, hash: 'sha256:5f8fa6d6e1c8fa26e8fd1a35b49353722b7068e761b0001390e48a6424144c51'}
+  - {seq: 5, filename: KR2p0153_005-CHANT.yaml, hash: 'sha256:2b199699c70c1c2bc3939f95112923115e35603b325fd6e3f4c9e3a2d84dfd17'}
+  - {seq: 6, filename: KR2p0153_006-CHANT.yaml, hash: 'sha256:c56e4ee43a546dd729d74a2afc9e809063586c27c3d051cbc67c44c6044f5791'}
+  - {seq: 7, filename: KR2p0153_007-CHANT.yaml, hash: 'sha256:3a18c3ce88da99074dcee00266b8c1ae95e959d020bf2ee79414b6d4d007fd8d'}
+  - {seq: 8, filename: KR2p0153_008-CHANT.yaml, hash: 'sha256:e842c5d8a5a2cca12933aea3e052fb4769215a96e2ae9585082fd7f3c4c4e106'}
+  - {seq: 9, filename: KR2p0153_009-CHANT.yaml, hash: 'sha256:4dafaa704d6aec317a6b8c20d250bda71797bac2c4c46089b8f116268a6e6f93'}
+  - {seq: 10, filename: KR2p0153_010-CHANT.yaml, hash: 'sha256:51e3423c6797ac0ca813647510964d89a22d6b2017bf39605f1176898e8d50c6'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR2p0153_001-CHANT.markers.yaml, hash: 'sha256:ad38faedafddea3f9d779d3b611620058ae87510b3551c88c0e6dfb4c3a0ea66'}
+  - {seq: 2, role: markers, filename: assets/KR2p0153_002-CHANT.markers.yaml, hash: 'sha256:7db90217adf9705a0db5ed64ccf40fea0545dbf19ccc22ba41c94fd225dbead5'}
+  - {seq: 3, role: markers, filename: assets/KR2p0153_003-CHANT.markers.yaml, hash: 'sha256:e435d64960eee2d8eddca12d7b606a51630567cc1f95f00c403877b2e7b5016f'}
+  - {seq: 4, role: markers, filename: assets/KR2p0153_004-CHANT.markers.yaml, hash: 'sha256:83ce9f228f429c09076b68f9b9c7b8c19ec5d957358a59fdec333aabfbe6da85'}
+  - {seq: 5, role: markers, filename: assets/KR2p0153_005-CHANT.markers.yaml, hash: 'sha256:37ae79ac4a80e026ba038ca36fdbc89cc7151f5285d532f7c7ad834396c192b1'}
+  - {seq: 6, role: markers, filename: assets/KR2p0153_006-CHANT.markers.yaml, hash: 'sha256:33e6270058995fbbba3fce7044b24e2dd537b95570d9d3af12504801a8e2c1c8'}
+  - {seq: 7, role: markers, filename: assets/KR2p0153_007-CHANT.markers.yaml, hash: 'sha256:49d0057885d139055bc7006703c8d1b1479dcef576a8fe0faa78af5afa3e66d4'}
+  - {seq: 8, role: markers, filename: assets/KR2p0153_008-CHANT.markers.yaml, hash: 'sha256:995e96f439b0a0365bbe5533c8fe4b42e35c3bb710c8420dc5fbe0a9a3b7671b'}
+  - {seq: 9, role: markers, filename: assets/KR2p0153_009-CHANT.markers.yaml, hash: 'sha256:7735cf3fea608e15eef23d5da9b5cc1b54dc7259b6a0b1b283c7023d5274211f'}
+  - {seq: 10, role: markers, filename: assets/KR2p0153_010-CHANT.markers.yaml, hash: 'sha256:75b8e8e6ef570b07f1259d6ac0544b7c43c85b3b46cd0dc8322e7972711c07e9'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR2p0153_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 77
+  label: 一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR2p0153_CHANT_002-1a.1-h
+    span:
+    - body
+    - 0
+    - 66
+  label: 二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR2p0153_CHANT_003-1a.1-h
+    span:
+    - body
+    - 0
+    - 51
+  label: 三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR2p0153_CHANT_004-1a.1-h
+    span:
+    - body
+    - 0
+    - 99
+  label: 四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR2p0153_CHANT_005-1a.1-h
+    span:
+    - body
+    - 0
+    - 91
+  label: 五
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR2p0153_CHANT_006-1a.1-h
+    span:
+    - body
+    - 0
+    - 118
+  label: 六
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR2p0153_CHANT_007-1a.1-h
+    span:
+    - body
+    - 0
+    - 54
+  label: 七
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR2p0153_CHANT_008-1a.1-h
+    span:
+    - body
+    - 0
+    - 92
+  label: 八
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR2p0153_CHANT_009-1a.1-h
+    span:
+    - body
+    - 0
+    - 52
+  label: 九
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR2p0153_CHANT_010-1a.1-h
+    span:
+    - body
+    - 0
+    - 40
+  label: 十
+  type: section
+  level: 1
+hash: sha256:5fb793a48958355d189a7450fa3580258c193db9f5aa290103cacb69c19afa7b

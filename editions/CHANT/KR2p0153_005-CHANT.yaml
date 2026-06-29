@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0153/chant/v1/juan/5
+seq: 5
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 五咎繇內用五刑出弋兵革罪涇桔虞以用威夏用戈征不服也愛而征之虞夏之治也禪而不傳義恒聖之治也古者堯生於天子而有天下聖以遇命仁以逢時未嘗遇不明並於大時神明均從天地佑之縱仁聖可與時弗可秉及矣
+  hash: sha256:b39030bae77d754d6e30c9b95c1ac39999c6089323126a5cb29c0370985c0a71
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0153_CHANT_005-1a.1-h}
+metadata:
+  title: 唐虞之道
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0153.xml
+hash: sha256:2b199699c70c1c2bc3939f95112923115e35603b325fd6e3f4c9e3a2d84dfd17

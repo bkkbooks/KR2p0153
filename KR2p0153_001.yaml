@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0153/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 一唐虞之道禪而不傳堯舜之王利天下而弗利也禪而不傳聖之盛也利天下而弗利也仁之至也古昔賢仁聖者如此身窮不均約而弗利躬仁矣必正其身然後正世聖道備矣故唐虞之道禪也
+  hash: sha256:9f50a163bb901382db325f2e7ecff80d0942cb458084989744b8f52cb2e96841
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0153_CHANT_001-1a.1-h}
+metadata:
+  title: 唐虞之道
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0153.xml
+hash: sha256:a7fea76f679ff20d1ffddf54c820c21207f1067229b8ae0cd9eaac12d79bb8c8

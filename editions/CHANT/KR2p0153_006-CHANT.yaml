@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0153/chant/v1/juan/6
+seq: 6
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 六夫古者舜居於草茅之中而不憂升為天子而不驕居草茅之中而不憂知命也升為天子而不驕不流也求乎大人之興美也今之弋於德者未年不忒君民而不驕卒王天下而不疑方在下位不以匹夫為輕秉及其有天下也不以天下為重有天下弗能益亡天下弗能損極仁之至利天下而弗利也
+  hash: sha256:4facea793a15b26b6a81b4d6dc6d49bd53ebf6ceb3467d2abc92603412b5b127
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0153_CHANT_006-1a.1-h}
+metadata:
+  title: 唐虞之道
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0153.xml
+hash: sha256:c56e4ee43a546dd729d74a2afc9e809063586c27c3d051cbc67c44c6044f5791

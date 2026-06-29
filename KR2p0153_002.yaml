@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0153/chant/v1/juan/2
+seq: 2
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二夫聖人上事天教民有尊也下事地教民有親也時事山川教民有敬也親事祖廟教民孝也太學之中天子親齒教民悌也先聖與後聖考後而遮先教民大順之道也
+  hash: sha256:257429dc8378359908b8dfff1cc33fdc6717ae0fcb0cabe898e70b667c7138c1
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0153_CHANT_002-1a.1-h}
+metadata:
+  title: 唐虞之道
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0153.xml
+hash: sha256:23dd6a6b455533ab4f83309e21c1f26c830b26daecd811995f9876b327c43168

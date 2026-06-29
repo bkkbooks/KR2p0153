@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0153/chant/v1/juan/8
+seq: 8
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 八古者堯之與舜也聞舜孝知其能養天下之老也聞舜弟知其能嗣天下之長也聞舜慈乎弟知其能事天下為民主也故其為瞽叟子也甚孝秉及其為堯臣也甚忠堯禪天下而授之南面而王而天下而甚君故堯之禪乎舜也如此也
+  hash: sha256:37be2d6664e0ee7d31659765afb758b9dc63362dccfe269dcda53e45d4a6bab0
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0153_CHANT_008-1a.1-h}
+metadata:
+  title: 唐虞之道
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0153.xml
+hash: sha256:e842c5d8a5a2cca12933aea3e052fb4769215a96e2ae9585082fd7f3c4c4e106

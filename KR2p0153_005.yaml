@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 五咎繇內用五刑出弋兵革罪涇桔虞以用威夏用戈征不服也愛而征之虞夏之治也禪而不傳義恆聖之治也古者堯生於天子而有天下聖以遇命仁以逢時未嘗遇不明並於大時神明均從天地佑之縱仁聖可與時弗可秉及矣
-  hash: sha256:649296d26e76e8024e4a3f0c7cc66c7e0a3a3451b6a441664984bf30e2e55b37
+  text: 五咎繇內用五刑出弋兵革罪涇桔虞以用威夏用戈征不服也愛而征之虞夏之治也禪而不傳義恒聖之治也古者堯生於天子而有天下聖以遇命仁以逢時未嘗遇不明並於大時神明均從天地佑之縱仁聖可與時弗可秉及矣
+  hash: sha256:b39030bae77d754d6e30c9b95c1ac39999c6089323126a5cb29c0370985c0a71
   markers:
   - {type: 'tls:head', offset: 0, content: '', id: KR2p0153_CHANT_005-1a.1-h}
 metadata:
@@ -15,4 +15,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR2p0153.xml
-hash: sha256:5a57f5b689a062f3f3a57003ca22764975a4fc22cd6be2bee309484ce2197c50
+hash: sha256:2b199699c70c1c2bc3939f95112923115e35603b325fd6e3f4c9e3a2d84dfd17
